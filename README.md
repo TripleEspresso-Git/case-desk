@@ -12,6 +12,7 @@ Demo del sistema que controla la relación entre Conexión Legal y Orange Nebula
 | `src/app.js`, `style.css`, `index.html` | Pantallas |
 | `test/` | Pruebas de reglas y de pantallas |
 | `PLAN.md` | Decisiones y plan del sistema real |
+| `GO-LIVE-ZOHO.md` | Mapa de Zoho y correos para el go live |
 | `reference/` | Prompt y prototipo originales |
 
 ```bash
