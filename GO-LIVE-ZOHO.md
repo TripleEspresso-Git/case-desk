@@ -7,6 +7,7 @@ Definido con Patrick el 25 de diciembre de 2026. **Nada de esto está construido
 - No se cambia nada en Zoho antes del go live.
 - El caso sale del módulo **Files** (`Deals` en la API), no de Leads.
 - Se marca con una casilla aparte en el File: **Ready for Case Desk**. No se agrega ni se mueve ninguna etapa.
+- **Todo el call center puede marcar la casilla.** Marcarla le arranca el reloj a Rafi si el caso está completo.
 - Al entrar a Case Desk, los correos salen solos a quienes les toca el caso: Rafi, su equipo y la firma asignada.
 
 ## 2. Qué pasa al marcar la casilla
@@ -18,7 +19,7 @@ Definido con Patrick el 25 de diciembre de 2026. **Nada de esto está construido
 5. Marcar la casilla otra vez no crea un caso doble: el File se reconoce por su Record Id.
 6. Desmarcarla no retira un caso ya ofrecido. Para eso está "Remove this case".
 
-La demo de hoy funciona distinto: todo caso importado queda como borrador hasta que Fernanda lo envía. El paso 3 es un cambio por construir.
+La demo de hoy funciona distinto: todo caso importado queda como borrador hasta que Fernanda lo envía, y la operadora no puede enviar. El paso 3 es un cambio por construir. Los intakes que se capturan a mano dentro de Case Desk siguen pasando por Fernanda.
 
 ## 3. Correos automáticos
 
@@ -88,7 +89,8 @@ Estado, tipo, fecha del accidente, descripción, nombre, teléfono, calificació
 
 ## 8. Por confirmar
 
-- [ ] Quién puede marcar la casilla. Marcarla le arranca el reloj a Rafi. Propuesta: solo Fernanda.
+- [ ] Propuesta: que Fernanda reciba un aviso de cada caso que sale solo, para detectar errores a tiempo.
+- [ ] Propuesta: que el historial del caso guarde quién marcó la casilla. Solo lo vería Conexión Legal.
 - [ ] Que "Type of case" sea la calificación de 1 a 5.
 - [ ] Que las fotos y el retainer estén en Attachments.
 - [ ] Que el plan de Zoho permita el envío automático. Si no, Case Desk consultaría Zoho cada pocos minutos; también hay que verificarlo.
